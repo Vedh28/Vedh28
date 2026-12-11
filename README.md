@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Vedh 👋
 
-<!--
-**Vedh28/Vedh28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical software across AI, data, and full-stack engineering.
 
-Here are some ideas to get you started:
+### Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [DocLM](https://github.com/Vedh28/DocLM) | Document Q&A and AI agent workflows. |
+| [Subeej](https://github.com/Vedh28/Subeej) | Agriculture intelligence for crop, field, and seed guidance. |
+| [Crisis](https://github.com/Vedh28/Crisis) | Hyper-local disaster reporting and response coordination. |
+| [XENECOSYS](https://github.com/Vedh28/XENECOSYS) | Offline emergency communication with hubs, relays, and adaptive routing. |
+| [ShortsFactory](https://github.com/Vedh28/ShortsFactory) | Automated Hindi comedy video generation and editing. |
+| [Spectra_Model](https://github.com/Vedh28/Spectra_Model) | Frequency-band activity model for scan scheduling. |
+
+### Tools I use
+
+Python · TypeScript · Dart · React · Next.js · FastAPI · Flask · Flutter · scikit-learn
+
+### More demos
+
+[Salary prediction](https://github.com/Vedh28/Salary) · [Mumbai house price prediction](https://github.com/Vedh28/HousePrecidtor)
